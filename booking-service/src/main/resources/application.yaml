@@ -1,0 +1,15 @@
+server:
+  port: 7777
+
+spring:
+  application:
+    name: booking-service
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/sbms36
+    username: surya
+    password: 1234
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
